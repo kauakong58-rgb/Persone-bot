@@ -1,0 +1,1 @@
+Use o backend do pacote Persone_Bot_IA.zip. Hospede-o em servidor Node.js com HTTPS e configure OPENAI_API_KEY no ambiente do servidor. Dentro do app, informe a URL pública do backend. Nunca embuta a chave no APK.

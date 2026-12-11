@@ -1,0 +1,6 @@
+{
+  "appId": "com.personebot.app",
+  "appName": "Persone Bot",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
